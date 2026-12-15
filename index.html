@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidharth S | Data Analytics Portfolio 2026</title>
+<meta name="description" content="Portfolio of Sidharth S, MSc Data Analytics student at Rajagiri. Two full-stack projects built with Python, Django, PHP and MySQL. Open to data analyst internships.">
+<meta property="og:title" content="Sidharth S | Data Analytics Portfolio 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#050608;--page:#0e1118;--ink:#f1f3f8;--muted:#a5aebf;--line:#252c3a;--accent:#ff8a4c;
+--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{background:var(--desk);color:var(--ink);font:400 1.0625rem/1.7 var(--body);padding:12px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.02;letter-spacing:-.03em}
+p{color:var(--muted);max-width:52ch}
+/* page */
+.page{background:var(--page);border:1px solid var(--line);border-radius:8px;min-height:calc(100vh - 24px);margin-bottom:12px;padding:clamp(1.5rem,4vw,3.5rem);padding-bottom:4.5rem;scroll-snap-align:start;display:grid;position:relative}
+.spread{grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-content:center}
+.spread>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.4rem}
+.small{font:400 .9rem var(--mono);color:var(--muted)}
+.link{color:var(--ink);text-underline-offset:5px}
+.link:hover{color:var(--accent)}
+/* cover */
+.cover{align-content:space-between}
+.cover h1{font-size:clamp(4.2rem,17vw,14rem);margin-top:6vh}
+.cover .meta{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem}
+.cover .meta p{color:var(--ink);font-size:1.25rem;max-width:30ch}
+.top{display:flex;justify-content:space-between;font:400 .9rem var(--mono);color:var(--muted)}
+.top b{color:var(--accent);font-weight:400}
+/* contents */
+.contents h2{font-size:clamp(2rem,4.2vw,3.6rem);max-width:16ch}
+.toc{list-style:none;padding:0;width:100%}
+.toc a{display:flex;justify-content:space-between;gap:1rem;text-decoration:none;padding:1.1rem 0;border-bottom:1px solid var(--line);font:700 1.5rem var(--head)}
+.toc a span{font:400 .95rem var(--mono);color:var(--muted)}
+.toc a:hover{color:var(--accent)}
+/* project */
+.spread h2{font-size:clamp(2.6rem,5.5vw,5rem)}
+.stack{font:400 .9rem var(--mono);color:var(--accent)}
+details summary{cursor:pointer;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:5px;width:fit-content}
+details summary:hover{color:var(--accent)}
+details ul{padding-left:1.2rem;margin-top:1rem;color:var(--muted);display:grid;gap:.6rem;max-width:50ch}
+.plate{align-items:stretch!important}
+.sheet{border:1px solid var(--line);border-radius:6px;background:var(--desk);padding:1.8rem;display:grid;gap:1.2rem;font-family:var(--mono);font-size:.9rem}
+.sheet .row{display:flex;justify-content:space-between;gap:1rem;padding-bottom:1rem;border-bottom:1px solid var(--line);color:var(--muted)}
+.sheet .row b{color:var(--ink);font-weight:400}
+.sheet .big{font:700 clamp(1.6rem,3vw,2.4rem) var(--head);color:var(--ink);letter-spacing:-.02em;padding:.6rem 0}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:64%;background:var(--accent)}
+.hot{color:var(--accent)!important}
+.cap{font:400 .8rem var(--mono);color:var(--muted)}
+/* cv */
+.cv{grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-content:center}
+.cv h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:2rem}
+dl{display:grid;gap:1.4rem}
+dt{font-weight:700;color:var(--ink)}
+dd{color:var(--muted)}
+.list{list-style:none;padding:0;display:grid;gap:1.3rem;color:var(--muted)}
+.list b{display:block;color:var(--ink)}
+.list+h3{margin-top:2rem}
+.cv h3{font-size:1.5rem;margin:2.2rem 0 1rem}
+/* closing */
+.end{align-content:center;gap:2rem}
+.end h2{font-size:clamp(2.6rem,7vw,6.5rem);max-width:15ch}
+.end .mail{font:700 clamp(1.3rem,3.6vw,2.8rem) var(--head);color:var(--accent);text-underline-offset:8px;width:fit-content;word-break:break-all}
+.end .mail:hover{color:var(--ink)}
+.end .rows{display:flex;flex-wrap:wrap;gap:.8rem 2.5rem}
+/* folio */
+.folio{position:fixed;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;padding:.9rem clamp(1.5rem,4vw,3.5rem);font:400 .85rem var(--mono);color:var(--muted);pointer-events:none}
+@media(max-width:820px){
+ .spread,.cv{grid-template-columns:1fr}
+ .page{min-height:auto}
+ .cover{min-height:calc(100vh - 24px)}
+ .plate{order:2}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<main>
+<section class="page cover" id="p1" aria-label="Cover">
+  <div class="top"><span>Portfolio 2026</span><b>Open to data analyst internships</b></div>
+  <h1>Sidharth S</h1>
+  <div class="meta">
+    <p>Data analytics student building with SQL, Python and the web.</p>
+    <span class="small">MSc Data Analytics<br>Rajagiri College of Social Sciences</span>
+  </div>
+</section>
+
+<section class="page spread contents" id="p2" aria-label="Contents">
+  <div>
+    <h2>I build things that work, then learn what the data says about them.</h2>
+    <p>I'm an MSc Data Analytics student who has already built and shipped two full projects on my own. This portfolio shows how.</p>
+  </div>
+  <div>
+    <ul class="toc">
+      <li><a href="#p3">Time Capsule Messenger <span>p. 3</span></a></li>
+      <li><a href="#p4">Grievance Portal <span>p. 4</span></a></li>
+      <li><a href="#p5">Skills and education <span>p. 5</span></a></li>
+      <li><a href="#p6">Contact <span>p. 6</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="page spread" id="p3" aria-label="Time Capsule Messenger">
+  <div>
+    <span class="stack">Python, Django, PHP, CSS</span>
+    <h2>Time Capsule Messenger</h2>
+    <p>Send encrypted photos, audio, video or text to another user. It stays locked until the date you choose. I built it twice, in PHP and in Django, to compare the two approaches.</p>
+    <details><summary>How it works</summary>
+      <ul>
+        <li>Message content is encrypted, and access is blocked until the sender's unlock time.</li>
+        <li>User accounts and message storage handle sending, receiving and scheduled delivery.</li>
+        <li>Two independent versions: PHP with CSS, and Python Django.</li>
+      </ul>
+    </details>
+    <a class="link" href="https://github.com/sidharths1810">Source code on GitHub</a>
+  </div>
+  <div class="plate">
+    <div class="sheet" role="img" aria-label="Illustration of a sealed message with an unlock countdown">
+      <div class="row"><span>From</span><b>Sender</b></div>
+      <div class="row"><span>Content</span><b>Video, 1 file</b></div>
+      <div class="row"><span>Status</span><b class="hot">Sealed</b></div>
+      <div class="big">Unlocks on the sender's chosen date</div>
+      <div class="bar"><i></i></div>
+    </div>
+    <span class="cap">Illustration of the unlock flow</span>
+  </div>
+</section>
+
+<section class="page spread" id="p4" aria-label="Grievance Portal">
+  <div class="plate">
+    <div class="sheet" role="img" aria-label="Illustration of grievance records with statuses">
+      <div class="row"><span>Grievance</span><b class="hot">Submitted</b></div>
+      <div class="row"><span>Grievance</span><b>Under review</b></div>
+      <div class="row"><span>Grievance</span><b>Resolved</b></div>
+      <div class="big">Every complaint tracked after submission</div>
+    </div>
+    <span class="cap">Illustration of status tracking</span>
+  </div>
+  <div>
+    <span class="stack">PHP, MySQL, JavaScript, HTML, CSS</span>
+    <h2>Rajagiri Grievance Portal</h2>
+    <p>Students submit complaints to the college in one place, and the college tracks each one after submission. It replaced paper-based complaint handling.</p>
+    <details><summary>How it works</summary>
+      <ul>
+        <li>JavaScript validates the form before submission, so entries arrive complete.</li>
+        <li>PHP processes each submission and MySQL stores and retrieves the grievance records.</li>
+        <li>The layout is responsive and works on phones.</li>
+      </ul>
+    </details>
+    <a class="link" href="https://github.com/sidharths1810">Source code on GitHub</a>
+  </div>
+</section>
+
+<section class="page cv" id="p5" aria-label="Skills and education">
+  <div>
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Data</dt><dd>SQL, MySQL, Python</dd></div>
+      <div><dt>Languages</dt><dd>C, C++, Java, JavaScript, PHP</dd></div>
+      <div><dt>Web frameworks</dt><dd>Django, MERN stack (MongoDB, Express, React, Node.js)</dd></div>
+      <div><dt>Learning next</dt><dd>pandas, NumPy, Excel, Power BI</dd></div>
+    </dl>
+  </div>
+  <div>
+    <h2>Education</h2>
+    <ul class="list">
+      <li><b>MSc Computer Science (Data Analytics)</b>Rajagiri College of Social Sciences, 2026 to present</li>
+      <li><b>Bachelor of Computer Applications</b>Kristu Jyoti College, MG University, 2023 to 2026</li>
+      <li><b>Class 12, Kerala State Board</b>NSBHSS Mannar, 2023</li>
+    </ul>
+    <h3>Certifications</h3>
+    <ul class="list">
+      <li>Python Django Certification</li>
+      <li>FAITH MERN Stack Certification</li>
+      <li>Inovus Labs IEDC Hackathon, Authentic Tech Masters (participant)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page end" id="p6" aria-label="Contact">
+  <h2>Hiring a data analyst intern?</h2>
+  <a class="mail" href="mailto:sidharth.s1810@gmail.com">sidharth.s1810@gmail.com</a>
+  <div class="rows">
+    <a class="link" href="tel:+919400297856">+91 94002 97856</a>
+    <a class="link" href="https://github.com/sidharths1810">github.com/sidharths1810</a>
+    <a class="link" href="Resume.pdf" download>Resume (PDF)</a>
+  </div>
+</section>
+</main>
+
+<div class="folio" aria-hidden="true"><span>Sidharth S</span><span id="n">1 / 6</span></div>
+
+<script>
+const pages=[...document.querySelectorAll('.page')],n=document.getElementById('n');
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting)n.textContent=(pages.indexOf(e.target)+1)+' / '+pages.length;
+}),{rootMargin:'-45% 0px -45% 0px'});
+pages.forEach(p=>io.observe(p));
+</script>
+</body>
+</html>
